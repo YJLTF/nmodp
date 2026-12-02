@@ -1,0 +1,20 @@
+{
+  "name": "nmodp",
+  "version": "0.1.0",
+  "description": "把联网环境装好的 node_modules 发布到 Nexus（raw / npm hosted），供离线环境拉取",
+  "type": "module",
+  "bin": {
+    "nmodp": "bin/nmodp.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "demo": "node examples/demo.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
